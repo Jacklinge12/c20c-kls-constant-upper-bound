@@ -1,0 +1,10 @@
+Gaussian               C_P= 1.00000  psi= 1.25331  psi^2= 1.57080 <= 3.1263*C_P= 3.12632: True
+uniform                C_P= 1.21585  psi= 1.73205  psi^2= 3.00000 <= 3.1263*C_P= 3.80115: True
+one-sided exponential  C_P= 3.90368  psi= 1.00000  psi^2= 1.00000 <= 3.1263*C_P=12.20415: True
+Laplace                C_P= 1.95618  psi= 0.70711  psi^2= 0.50000 <= 3.1263*C_P= 6.11566: True
+logistic               C_P= 1.20840  psi= 1.10266  psi^2= 1.21585 <= 3.1263*C_P= 3.77784: True
+triangle               C_P= 1.03749  psi= 1.22474  psi^2= 1.50000 <= 3.1263*C_P= 3.24353: True
+exp(-x^4)              C_P= 1.08092  psi= 1.55908  psi^2= 2.43075 <= 3.1263*C_P= 3.37930: True
+Gamma(3)               C_P= 1.77778  psi= 1.17061  psi^2= 1.37033 <= 3.1263*C_P= 5.55790: True
+known exact values: Gaussian C_P=1, psi^2=pi/2=1.5708; uniform C_P=12/pi^2=1.2159, psi^2=3; one-sided exp C_P=4, psi=1
+all checks hold: True
